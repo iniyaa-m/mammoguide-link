@@ -1,0 +1,18 @@
+{
+  "language": "te", "language_name": "తెలుగు",
+  "email": {
+    "appointment_subject": "MammoGuide – అపాయింట్‌మెంట్ రిమైండర్",
+    "appointment_body": "ప్రియమైన {name},\n\nమీ {type} అపాయింట్‌మెంట్ {hospital} లో {date} న {time} కి షెడ్యూల్ చేయబడింది.\n\nMammoGuide బృందం",
+    "screening_subject": "MammoGuide – మీ స్క్రీనింగ్ సమయం",
+    "screening_body": "ప్రియమైన {name},\nరిస్క్ స్థాయి: {risk_level}\nసిఫారసు: {recommendation}\nMammoGuide బృందం",
+    "followup_subject": "MammoGuide – ఫాలో-అప్ రిమైండర్",
+    "followup_body": "ప్రియమైన {name},\nతదుపరి స్క్రీనింగ్: {next_date}\nMammoGuide బృందం"
+  },
+  "voice": {
+    "call_message": "నమస్కారం {name}. ఇది MammoGuide. మీ స్క్రీనింగ్ అపాయింట్‌మెంట్ ఏడు రోజులలో ఉంది.",
+    "high_risk_message": "ఇది MammoGuide. మీరు అధిక ప్రమాదంగా గుర్తించబడ్డారు. 30 రోజులలో మాంమోగ్రామ్ చేయించుకోండి."
+  },
+  "symptoms": { "breast_lump": "రొమ్ము గడ్డ", "underarm_lump": "చంకలో గడ్డ", "breast_pain": "రొమ్ము నొప్పి", "shape_change": "రొమ్ము ఆకారం మారడం", "skin_dimpling": "చర్మం గుంటపడడం", "nipple_discharge": "నిప్పుల్ డిస్చార్జ్", "redness": "ఎర్రబడడం", "swelling": "వాపు", "lymph_node_swelling": "లింఫ్ నోడ్ వాపు", "nipple_inversion": "నిప్పుల్ లోపలికి వెళ్ళడం", "irritation": "నిరంతర జ్వలన" },
+  "risk_levels": { "Low": "తక్కువ ప్రమాదం", "Medium": "మధ్యస్థ ప్రమాదం", "High": "అధిక ప్రమాదం" },
+  "recommendations": { "Low": "నెలవారీ స్వయం పరీక్ష కొనసాగించండి.", "Medium": "3 నెలలలో క్లినికల్ పరీక్ష చేయించుకోండి.", "High": "30 రోజులలో మాంమోగ్రామ్ చేయించుకోండి." }
+}

@@ -1,0 +1,8 @@
+{
+  "language": "mr", "language_name": "मराठी",
+  "email": { "appointment_subject": "MammoGuide – अपॉइंटमेंट स्मरणपत्र", "appointment_body": "प्रिय {name},\n{type} अपॉइंटमेंट {hospital} येथे {date} रोजी {time} वाजता.\nMammoGuide टीम", "screening_subject": "MammoGuide – तपासणीची वेळ", "screening_body": "प्रिय {name},\nधोका पातळी: {risk_level}\nMammoGuide टीम", "followup_subject": "MammoGuide – फॉलो-अप स्मरणपत्र", "followup_body": "प्रिय {name},\nपुढील तपासणी: {next_date}\nMammoGuide टीम" },
+  "voice": { "call_message": "नमस्कार {name}. हे MammoGuide आहे. तुमची तपासणी सात दिवसांत आहे.", "high_risk_message": "हे MammoGuide आहे. तुम्हाला उच्च धोका म्हणून ओळखले गेले आहे." },
+  "symptoms": { "breast_lump": "स्तनातील गाठ", "underarm_lump": "काखेतील गाठ", "breast_pain": "स्तनदुखी", "shape_change": "स्तनाचा आकार बदल", "skin_dimpling": "त्वचेवर खड्डे", "nipple_discharge": "स्तनाग्र स्राव", "redness": "लालसरपणा", "swelling": "सूज", "lymph_node_swelling": "लिम्फ नोड सूज", "nipple_inversion": "स्तनाग्र आतमध्ये जाणे", "irritation": "सतत जळजळ" },
+  "risk_levels": { "Low": "कमी धोका", "Medium": "मध्यम धोका", "High": "उच्च धोका" },
+  "recommendations": { "Low": "मासिक स्व-तपासणी सुरू ठेवा.", "Medium": "3 महिन्यांत नैदानिक तपासणी करा.", "High": "30 दिवसांत मॅमोग्राम करा." }
+}

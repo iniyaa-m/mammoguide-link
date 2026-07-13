@@ -1,0 +1,8 @@
+{
+  "language": "ml", "language_name": "മലയാളം",
+  "email": { "appointment_subject": "MammoGuide – അപ്പോയിന്റ്മെന്റ് റിമൈൻഡർ", "appointment_body": "പ്രിയ {name},\n{type} അപ്പോയിന്റ്മെന്റ് {hospital} ൽ {date} ന് {time} ന്.\nMammoGuide ടീം", "screening_subject": "MammoGuide – സ്ക്രീനിംഗ് സമയം", "screening_body": "പ്രിയ {name},\nറിസ്ക് ലെവൽ: {risk_level}\nMammoGuide ടീം", "followup_subject": "MammoGuide – ഫോളോ-അപ്പ്", "followup_body": "പ്രിയ {name},\nഅടുത്ത സ്ക്രീനിംഗ്: {next_date}\nMammoGuide ടീം" },
+  "voice": { "call_message": "ഹലോ {name}. ഇത് MammoGuide ആണ്. നിങ്ങളുടെ സ്ക്രീനിംഗ് ഏഴ് ദിവസത്തിനുള്ളിൽ ആണ്.", "high_risk_message": "ഇത് MammoGuide ആണ്. നിങ്ങൾ ഉയർന്ന അപകടസാധ്യതയായി തിരിച്ചറിഞ്ഞിരിക്കുന്നു." },
+  "symptoms": { "breast_lump": "മാറിടം കട്ടി", "underarm_lump": "കക്ഷം കട്ടി", "breast_pain": "മാറിടം വേദന", "shape_change": "മാറിടം ആകൃതി മാറ്റം", "skin_dimpling": "ചർമ്മം കുഴിവ്", "nipple_discharge": "മുലക്കണ്ണ് സ്രവം", "redness": "ചുവപ്പ്", "swelling": "നീർക്കെട്ട്", "lymph_node_swelling": "ലിംഫ് നോഡ് നീർക്കെട്ട്", "nipple_inversion": "മുലക്കണ്ണ് അകത്തേക്ക്", "irritation": "തുടർ ജ്വലനം" },
+  "risk_levels": { "Low": "കുറഞ്ഞ അപകടം", "Medium": "ഇടത്തരം അപകടം", "High": "ഉയർന്ന അപകടം" },
+  "recommendations": { "Low": "മാസംതോറും സ്വയം പരിശോധന തുടരുക.", "Medium": "3 മാസത്തിനുള്ളിൽ ക്ലിനിക്കൽ പരിശോധന.", "High": "30 ദിവസത്തിനുള്ളിൽ മാമോഗ്രാം ചെയ്യുക." }
+}

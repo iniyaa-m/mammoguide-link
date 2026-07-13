@@ -1,0 +1,80 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * { box-sizing: border-box; }
+  body { @apply bg-background text-slate-800 font-sans antialiased; }
+}
+
+@layer components {
+  .glass {
+    @apply bg-white/70 backdrop-blur-md border border-white/20 shadow-lg;
+  }
+  .dark .glass {
+    @apply bg-slate-800/70 border-slate-700/20;
+  }
+  .glass-card {
+    @apply glass rounded-2xl p-6;
+  }
+  .btn-primary {
+    @apply bg-teal-700 hover:bg-teal-800 text-white font-semibold px-6 py-3 rounded-xl transition-all duration-200 shadow-md hover:shadow-lg hover:-translate-y-0.5;
+  }
+  .btn-secondary {
+    @apply bg-navy-800 hover:bg-navy-700 text-white font-semibold px-6 py-3 rounded-xl transition-all duration-200 shadow-md hover:shadow-lg hover:-translate-y-0.5;
+  }
+  .btn-outline {
+    @apply border-2 border-teal-700 text-teal-700 hover:bg-teal-700 hover:text-white font-semibold px-6 py-3 rounded-xl transition-all duration-200;
+  }
+  .section-title {
+    @apply text-3xl font-bold text-slate-800 dark:text-white;
+  }
+  .gradient-text {
+    @apply bg-gradient-to-r from-teal-700 to-emerald-500 bg-clip-text text-transparent;
+  }
+  .card-hover {
+    @apply transition-all duration-300 hover:-translate-y-1 hover:shadow-xl cursor-pointer;
+  }
+  .nav-link {
+    @apply text-slate-600 hover:text-teal-700 font-medium transition-colors duration-200 text-sm dark:text-slate-300 dark:hover:text-teal-400;
+  }
+  .sidebar-link {
+    @apply flex items-center gap-3 px-4 py-3 rounded-xl text-slate-600 hover:bg-teal-50 hover:text-teal-700 font-medium transition-all duration-200 dark:text-slate-300 dark:hover:bg-slate-700 dark:hover:text-teal-400;
+  }
+  .sidebar-link.active {
+    @apply bg-teal-700 text-white hover:bg-teal-800 hover:text-white dark:bg-teal-700 dark:text-white;
+  }
+}
+
+:root {
+  --teal: #0F766E;
+  --navy: #1E3A8A;
+  --emerald: #10B981;
+  --bg: #F8FAFC;
+  --dark: #0F172A;
+}
+
+.waveform-bar {
+  display: inline-block;
+  width: 4px;
+  margin: 0 2px;
+  background: linear-gradient(to top, #0F766E, #10B981);
+  border-radius: 2px;
+  animation: wave 1.5s ease-in-out infinite;
+}
+.waveform-bar:nth-child(2) { animation-delay: 0.1s; }
+.waveform-bar:nth-child(3) { animation-delay: 0.2s; }
+.waveform-bar:nth-child(4) { animation-delay: 0.3s; }
+.waveform-bar:nth-child(5) { animation-delay: 0.4s; }
+.waveform-bar:nth-child(6) { animation-delay: 0.3s; }
+.waveform-bar:nth-child(7) { animation-delay: 0.2s; }
+.waveform-bar:nth-child(8) { animation-delay: 0.1s; }
+
+@keyframes wave {
+  0%, 100% { height: 8px; }
+  50% { height: 32px; }
+}
+
+.scrollbar-hide::-webkit-scrollbar { display: none; }
+.scrollbar-hide { -ms-overflow-style: none; scrollbar-width: none; }

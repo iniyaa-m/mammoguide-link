@@ -1,0 +1,39 @@
+{
+  "language": "en",
+  "language_name": "English",
+  "email": {
+    "appointment_subject": "MammoGuide – Appointment Reminder",
+    "appointment_body": "Dear {name},\n\nThis is a reminder that your {type} appointment is scheduled at {hospital} on {date} at {time}.\n\nPlease arrive 15 minutes early and bring any previous reports.\n\nStay healthy,\nMammoGuide Team",
+    "screening_subject": "MammoGuide – Time for Your Breast Screening",
+    "screening_body": "Dear {name},\n\nBased on your risk profile, it's time to schedule your breast cancer screening.\n\nYour risk level: {risk_level}\nRecommendation: {recommendation}\n\nPlease book an appointment at your nearest certified hospital.\n\nTake care,\nMammoGuide Team",
+    "followup_subject": "MammoGuide – Follow-Up Reminder",
+    "followup_body": "Dear {name},\n\nThis is a gentle reminder to complete your follow-up screening.\n\nLast screening: {last_date}\nNext screening due: {next_date}\n\nEarly detection saves lives.\n\nMammoGuide Team"
+  },
+  "voice": {
+    "call_message": "Hello {name}. This is MammoGuide. Your breast cancer screening appointment is due within seven days. Please schedule your screening immediately. Early detection saves lives. Thank you.",
+    "high_risk_message": "This is MammoGuide. You have been identified as high risk. Please schedule a mammogram within the next 30 days. Contact your nearest hospital immediately."
+  },
+  "symptoms": {
+    "breast_lump": "Breast Lump",
+    "underarm_lump": "Underarm Lump",
+    "breast_pain": "Breast Pain",
+    "shape_change": "Change in Breast Shape",
+    "skin_dimpling": "Skin Dimpling",
+    "nipple_discharge": "Nipple Discharge",
+    "redness": "Redness",
+    "swelling": "Swelling",
+    "lymph_node_swelling": "Lymph Node Swelling",
+    "nipple_inversion": "Nipple Inversion",
+    "irritation": "Persistent Breast Irritation"
+  },
+  "risk_levels": {
+    "Low": "Low Risk",
+    "Medium": "Medium Risk",
+    "High": "High Risk"
+  },
+  "recommendations": {
+    "Low": "Continue monthly self-examinations. Schedule a clinical breast exam every 1-3 years. Maintain a healthy lifestyle.",
+    "Medium": "Schedule a clinical breast exam within 3 months. Consider a mammogram if over 40. Set up regular reminder alerts.",
+    "High": "Schedule a mammogram within 30 days. Consult an oncologist immediately. Set up emergency follow-up reminders."
+  }
+}

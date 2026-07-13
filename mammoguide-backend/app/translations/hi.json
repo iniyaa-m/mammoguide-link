@@ -1,0 +1,39 @@
+{
+  "language": "hi",
+  "language_name": "हिंदी",
+  "email": {
+    "appointment_subject": "MammoGuide – अपॉइंटमेंट रिमाइंडर",
+    "appointment_body": "प्रिय {name},\n\nआपका {type} अपॉइंटमेंट {hospital} में {date} को {time} बजे निर्धारित है।\n\n15 मिनट पहले पहुंचें और पिछली रिपोर्ट लाएं।\n\nस्वस्थ रहें,\nMammoGuide टीम",
+    "screening_subject": "MammoGuide – आपकी स्तन जांच का समय",
+    "screening_body": "प्रिय {name},\n\nआपके जोखिम प्रोफ़ाइल के आधार पर स्तन कैंसर जांच का समय आ गया है।\n\nजोखिम स्तर: {risk_level}\nसिफारिश: {recommendation}\n\nMammoGuide टीम",
+    "followup_subject": "MammoGuide – फॉलो-अप रिमाइंडर",
+    "followup_body": "प्रिय {name},\n\nपिछली जांच: {last_date}\nअगली जांच: {next_date}\n\nजल्दी पहचान जिंदगी बचाती है।\n\nMammoGuide टीम"
+  },
+  "voice": {
+    "call_message": "नमस्ते {name}। यह MammoGuide है। आपकी स्तन कैंसर स्क्रीनिंग अपॉइंटमेंट सात दिनों में है। कृपया तुरंत अपॉइंटमेंट लें।",
+    "high_risk_message": "यह MammoGuide है। आपको उच्च जोखिम के रूप में पहचाना गया है। अगले 30 दिनों में मैमोग्राम करवाएं।"
+  },
+  "symptoms": {
+    "breast_lump": "स्तन में गांठ",
+    "underarm_lump": "बगल में गांठ",
+    "breast_pain": "स्तन दर्द",
+    "shape_change": "स्तन आकृति में बदलाव",
+    "skin_dimpling": "त्वचा में गड्ढे",
+    "nipple_discharge": "निपल से स्राव",
+    "redness": "लालिमा",
+    "swelling": "सूजन",
+    "lymph_node_swelling": "लिम्फ नोड सूजन",
+    "nipple_inversion": "निपल का अंदर जाना",
+    "irritation": "लगातार स्तन जलन"
+  },
+  "risk_levels": {
+    "Low": "कम जोखिम",
+    "Medium": "मध्यम जोखिम",
+    "High": "उच्च जोखिम"
+  },
+  "recommendations": {
+    "Low": "मासिक स्व-परीक्षण जारी रखें। हर 1-3 साल में नैदानिक स्तन परीक्षण करवाएं।",
+    "Medium": "3 महीने में नैदानिक स्तन परीक्षण करवाएं। 40 से ऊपर हैं तो मैमोग्राम पर विचार करें।",
+    "High": "30 दिनों में मैमोग्राम करवाएं। तुरंत ऑन्कोलॉजिस्ट से मिलें।"
+  }
+}

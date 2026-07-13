@@ -1,0 +1,8 @@
+{
+  "language": "bn", "language_name": "বাংলা",
+  "email": { "appointment_subject": "MammoGuide – অ্যাপয়েন্টমেন্ট রিমাইন্ডার", "appointment_body": "প্রিয় {name},\n{type} অ্যাপয়েন্টমেন্ট {hospital} এ {date} তারিখে {time} এ।\nMammoGuide দল", "screening_subject": "MammoGuide – স্ক্রিনিং সময়", "screening_body": "প্রিয় {name},\nঝুঁকি স্তর: {risk_level}\nMammoGuide দল", "followup_subject": "MammoGuide – ফলো-আপ রিমাইন্ডার", "followup_body": "প্রিয় {name},\nপরবর্তী স্ক্রিনিং: {next_date}\nMammoGuide দল" },
+  "voice": { "call_message": "হ্যালো {name}। এটি MammoGuide। আপনার স্ক্রিনিং সাত দিনের মধ্যে।", "high_risk_message": "এটি MammoGuide। আপনি উচ্চ ঝুঁকি হিসেবে চিহ্নিত হয়েছেন।" },
+  "symptoms": { "breast_lump": "স্তনে গোটা", "underarm_lump": "বগলে গোটা", "breast_pain": "স্তনে ব্যথা", "shape_change": "স্তনের আকৃতি পরিবর্তন", "skin_dimpling": "ত্বকে গর্ত", "nipple_discharge": "নিপল থেকে নিঃসরণ", "redness": "লালভাব", "swelling": "ফোলা", "lymph_node_swelling": "লিম্ফ নোড ফোলা", "nipple_inversion": "নিপল ভেতরে যাওয়া", "irritation": "ক্রমাগত জ্বলন" },
+  "risk_levels": { "Low": "কম ঝুঁকি", "Medium": "মাঝারি ঝুঁকি", "High": "উচ্চ ঝুঁকি" },
+  "recommendations": { "Low": "মাসিক স্ব-পরীক্ষা চালিয়ে যান।", "Medium": "৩ মাসের মধ্যে ক্লিনিক্যাল পরীক্ষা করুন।", "High": "৩০ দিনের মধ্যে ম্যামোগ্রাম করুন।" }
+}

@@ -1,0 +1,8 @@
+{
+  "language": "kn", "language_name": "ಕನ್ನಡ",
+  "email": { "appointment_subject": "MammoGuide – ಅಪಾಯಿಂಟ್‌ಮೆಂಟ್ ರಿಮೈಂಡರ್", "appointment_body": "ಪ್ರಿಯ {name},\n{type} ಅಪಾಯಿಂಟ್‌ಮೆಂಟ್ {hospital} ನಲ್ಲಿ {date} ರಂದು {time} ಕ್ಕೆ.\nMammoGuide ತಂಡ", "screening_subject": "MammoGuide – ಸ್ಕ್ರೀನಿಂಗ್ ಸಮಯ", "screening_body": "ಪ್ರಿಯ {name},\nಅಪಾಯ ಮಟ್ಟ: {risk_level}\nMammoGuide ತಂಡ", "followup_subject": "MammoGuide – ಫಾಲೋ-ಅಪ್", "followup_body": "ಪ್ರಿಯ {name},\nಮುಂದಿನ ಸ್ಕ್ರೀನಿಂಗ್: {next_date}\nMammoGuide ತಂಡ" },
+  "voice": { "call_message": "ನಮಸ್ಕಾರ {name}. ಇದು MammoGuide. ನಿಮ್ಮ ಸ್ಕ್ರೀನಿಂಗ್ ಏಳು ದಿನಗಳಲ್ಲಿ ಇದೆ.", "high_risk_message": "ಇದು MammoGuide. ನೀವು ಅಧಿಕ ಅಪಾಯ ಎಂದು ಗುರುತಿಸಲಾಗಿದೆ." },
+  "symptoms": { "breast_lump": "ಸ್ತನ ಗಂಟು", "underarm_lump": "ಆರ್ಮ್‌ಪಿಟ್ ಗಂಟು", "breast_pain": "ಸ್ತನ ನೋವು", "shape_change": "ಸ್ತನ ಆಕಾರ ಬದಲಾವಣೆ", "skin_dimpling": "ಚರ್ಮ ಕುಳಿ", "nipple_discharge": "ನಿಪ್ಪಲ್ ಡಿಸ್ಚಾರ್ಜ್", "redness": "ಕೆಂಪಾಗುವಿಕೆ", "swelling": "ಊತ", "lymph_node_swelling": "ಲಿಂಫ್ ನೋಡ್ ಊತ", "nipple_inversion": "ನಿಪ್ಪಲ್ ಒಳಕ್ಕೆ ಹೋಗುವಿಕೆ", "irritation": "ನಿರಂತರ ಉರಿ" },
+  "risk_levels": { "Low": "ಕಡಿಮೆ ಅಪಾಯ", "Medium": "ಮಧ್ಯಮ ಅಪಾಯ", "High": "ಹೆಚ್ಚಿನ ಅಪಾಯ" },
+  "recommendations": { "Low": "ಮಾಸಿಕ ಸ್ವ-ಪರೀಕ್ಷೆ ಮುಂದುವರಿಸಿ.", "Medium": "3 ತಿಂಗಳಲ್ಲಿ ಕ್ಲಿನಿಕಲ್ ಪರೀಕ್ಷೆ ಮಾಡಿಸಿ.", "High": "30 ದಿನಗಳಲ್ಲಿ ಮ್ಯಾಮೋಗ್ರಾಮ್ ಮಾಡಿಸಿ." }
+}
